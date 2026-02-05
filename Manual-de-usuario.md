@@ -24,7 +24,7 @@ Esta funcionalidad mejora la experiencia del cliente y aporta ventajas al negoci
 	· Permite actualizar la carta fácilmente desde el código.
 	· Facilita la lectura en cualquier momento, incluso antes de acudir al local.
 _________________________________________________________________________________________________________________________________
-###❔Información del bar
+### ❔Información del bar
 La aplicación incluye una sección dedicada a la información general del establecimiento, donde el usuario puede conocer mejor el bar antes o durante su visita.
 En esta sección se muestra información como:
 	· Descripción del bar.
